@@ -126,6 +126,7 @@ export default function ResultsScreen() {
                   progress={result.lessonProgress}
                   showLabel
                   animated={showProgressAnimation}
+                  label={`Result Submission Progress`}
                 />
               </div>
             </div>

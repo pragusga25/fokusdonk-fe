@@ -69,7 +69,12 @@ export default function LessonList() {
               best={profile.bestStreak}
             />
           </div>
-          <ProgressBar progress={profile.progress} showLabel animated={false} />
+          <ProgressBar
+            progress={profile.progress}
+            showLabel
+            animated={false}
+            label="Problem Progress (Problems Answered / Total Problems)"
+          />
         </div>
       )}
 
@@ -126,6 +131,8 @@ export default function LessonList() {
                         progress={lesson.progress}
                         className="mb-2"
                         animated={false}
+                        showLabel
+                        label={`Best Score Progress`}
                       />
                     )}
                   </div>
